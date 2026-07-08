@@ -1,0 +1,63 @@
+Project: E-Commerce REST API (Laravel 12 + Sanctum)
+
+Features
+
+1. Authentication
+Register
+Login
+Logout
+Forgot Password
+Reset Password
+Profile Update
+Change Password
+
+2. User Management
+Customer
+Admin
+Roles & Permissions
+
+3. Category Module
+Create Category
+Update Category
+Delete Category
+List Categories
+
+4. Product Module
+Create Product
+Update Product
+Delete Product
+Product Images
+Product Variants
+Product Stock
+
+5. Cart Module
+Add To Cart
+Update Quantity
+Remove Item
+View Cart
+
+6. Wishlist Module
+Add Wishlist
+Remove Wishlist
+
+7. Order Module
+Place Order
+Order History
+Order Details
+Cancel Order
+
+8. Address Module
+Add Address
+Update Address
+Delete Address
+Default Address
+
+9. Payment Module
+COD
+Razorpay Integration (later)
+
+10. Admin Dashboard APIs
+Total Users
+Total Orders
+Total Revenue
+Recent Orders
