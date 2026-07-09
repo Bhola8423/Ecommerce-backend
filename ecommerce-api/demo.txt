@@ -1,0 +1,23 @@
+app/
+├── Http/
+│   ├── Controllers/Api/AuthController.php
+│   ├── Requests/
+│   │   ├── RegisterRequest.php
+│   │   └── LoginRequest.php
+│   └── Resources/
+│       └── UserResource.php
+│
+├── Services/
+│   └── AuthService.php
+│
+├── Traits/
+│   └── ApiResponseTrait.php
+
+------------ Register payload ------------
+{
+    "name": "Bhola",
+    "email": "bhola@gmail.com",
+    "phone": "9876543210",
+    "password": "password123",
+    "password_confirmation": "password123"
+}
